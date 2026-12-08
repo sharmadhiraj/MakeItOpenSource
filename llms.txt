@@ -1,0 +1,36 @@
+# Make It Open Source
+
+> Python command line script that creates a public GitHub repository named after the current folder and connects git, in one command (`mios`).
+
+## When to use
+
+- Use it when you start a project locally and want a GitHub repository with `origin` set, without opening github.com.
+- Not for: organisation repositories, templates, or pushing large existing histories (use `gh repo create` for those).
+
+## Facts
+
+- Python 3.9 or newer, standard library only
+- Token from `GITHUB_TOKEN`, `config.py` or `gh auth token`
+- Public repository by default, `--private` for private
+
+## Install
+
+`pipx install git+https://github.com/sharmadhiraj/MakeItOpenSource.git`
+
+## Commands
+
+- `mios`: ask for name and description, offer to connect git
+- `mios q`: folder name, no description, connect git
+- `mios -y -d "text"`: no questions
+- `mios --private`, `-n NAME`, `--push`
+
+## Example
+
+```bash
+cd my-project && mios q --push
+```
+
+## Links
+
+- [README](https://github.com/sharmadhiraj/MakeItOpenSource/blob/master/README.md)
+- [CHANGELOG](https://github.com/sharmadhiraj/MakeItOpenSource/blob/master/CHANGELOG.md)
