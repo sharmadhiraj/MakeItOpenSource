@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "make-it-open-source"
+description = "Create a public GitHub repository from the current folder and connect git, in one command."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dynamic = ["version"]
+
+[project.scripts]
+mios = "mios:main"
+
+[tool.setuptools]
+py-modules = ["mios"]
+
+[tool.setuptools.dynamic]
+version = { attr = "mios.__version__" }
