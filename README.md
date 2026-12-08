@@ -13,7 +13,7 @@ Init git project & connect to remote (y or n)? y
 
 ## Install
 
-Python 3.9 or newer, no other dependencies.
+Python 3.10 or newer, no other dependencies.
 
 ```bash
 pipx install git+https://github.com/sharmadhiraj/MakeItOpenSource.git

@@ -9,7 +9,7 @@
 
 ## Facts
 
-- Python 3.9 or newer, standard library only
+- Python 3.10 or newer, standard library only
 - Token from `GITHUB_TOKEN`, `config.py` or `gh auth token`
 - Public repository by default, `--private` for private
 

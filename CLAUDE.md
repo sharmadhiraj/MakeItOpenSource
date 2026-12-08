@@ -11,6 +11,6 @@ Python script (`mios`) that creates a public GitHub repo from the current folder
 - `tests/`: unittest with mocked HTTP and git
 
 ## Rules
-- No third-party dependencies, Python 3.9 compatible
+- No third-party dependencies, Python 3.10 compatible
 - `config.py` holds a token and is git-ignored
 - Work on master, no PR
